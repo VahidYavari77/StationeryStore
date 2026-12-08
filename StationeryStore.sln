@@ -1,0 +1,108 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37614.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Framework", "Framework", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{1CE6E103-6AEE-4494-9C3E-40A01911E559}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{F4FE5006-F5BB-40F9-A02E-8FD94F283F44}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{0FF456C4-8167-4BCF-90A6-127955099AD2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{4B7CC131-9397-4C1D-BFCD-4E7FC9A96E2A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StationeryStore.Framework", "Framework\StationeryStore.Framework\StationeryStore.Framework.csproj", "{6659547B-452F-4E65-B356-1EDF765E28F9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{0DB3AFE8-825A-47B2-BD97-23CDCAC5A932}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{B7BB8753-0652-46AD-B00B-D9BA22B71899}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StationeryStore.Domain.Core", "src\Domain\Core\StationeryStore.Domain.Core\StationeryStore.Domain.Core.csproj", "{62463DE2-5C5F-4EFE-8E4F-F4AAC46311AA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ApplicationServices", "ApplicationServices", "{5071CA3B-5FE2-46CE-9A01-4D472A8C63C5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StationeryStore.Domain.ApplicationServices", "src\Domain\ApplicationServices\StationeryStore.Domain.ApplicationServices\StationeryStore.Domain.ApplicationServices.csproj", "{E2338A77-76A0-4731-9055-549240C6D812}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StationeryStore.Domain.Services", "src\Domain\Services\StationeryStore.Domain.Services\StationeryStore.Domain.Services.csproj", "{4C464D38-5581-4D6C-86D2-ADF86E8CEE65}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "EfCore", "EfCore", "{790A09AC-1FDB-4218-9300-3994923B1CEA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Payment", "Payment", "{B3AA7689-33B2-4760-A629-C11AC69461DE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Identity", "Identity", "{1292B617-7F98-4951-AC4B-09BF87E9B0A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StationeryStore.Infrastructure.EfCore", "src\Infrastructure\EfCore\StationeryStore.Infrastructure.EfCore\StationeryStore.Infrastructure.EfCore.csproj", "{7A01E2D1-7700-4E10-9EB2-DCD76516F096}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StationeryStore.Infrastructure.Identity", "src\Infrastructure\Identity\StationeryStore.Infrastructure.Identity\StationeryStore.Infrastructure.Identity.csproj", "{5E30379E-ED67-4670-A0B6-DCC08703011D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StationeryStore.Infrastructure.Payment", "src\Infrastructure\Payment\StationeryStore.Infrastructure.Payment\StationeryStore.Infrastructure.Payment.csproj", "{21AAD338-9922-4F39-9401-ABD1D78A097B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StationeryStore.Presentation.Api", "src\Presentation\StationeryStore.Presentation.Api\StationeryStore.Presentation.Api.csproj", "{03E7BD74-A574-4130-A0BE-D221DED8DE27}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6659547B-452F-4E65-B356-1EDF765E28F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6659547B-452F-4E65-B356-1EDF765E28F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6659547B-452F-4E65-B356-1EDF765E28F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6659547B-452F-4E65-B356-1EDF765E28F9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62463DE2-5C5F-4EFE-8E4F-F4AAC46311AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62463DE2-5C5F-4EFE-8E4F-F4AAC46311AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62463DE2-5C5F-4EFE-8E4F-F4AAC46311AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62463DE2-5C5F-4EFE-8E4F-F4AAC46311AA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E2338A77-76A0-4731-9055-549240C6D812}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2338A77-76A0-4731-9055-549240C6D812}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2338A77-76A0-4731-9055-549240C6D812}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2338A77-76A0-4731-9055-549240C6D812}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C464D38-5581-4D6C-86D2-ADF86E8CEE65}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C464D38-5581-4D6C-86D2-ADF86E8CEE65}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C464D38-5581-4D6C-86D2-ADF86E8CEE65}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C464D38-5581-4D6C-86D2-ADF86E8CEE65}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A01E2D1-7700-4E10-9EB2-DCD76516F096}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A01E2D1-7700-4E10-9EB2-DCD76516F096}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A01E2D1-7700-4E10-9EB2-DCD76516F096}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A01E2D1-7700-4E10-9EB2-DCD76516F096}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E30379E-ED67-4670-A0B6-DCC08703011D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E30379E-ED67-4670-A0B6-DCC08703011D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E30379E-ED67-4670-A0B6-DCC08703011D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E30379E-ED67-4670-A0B6-DCC08703011D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{21AAD338-9922-4F39-9401-ABD1D78A097B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21AAD338-9922-4F39-9401-ABD1D78A097B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21AAD338-9922-4F39-9401-ABD1D78A097B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21AAD338-9922-4F39-9401-ABD1D78A097B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03E7BD74-A574-4130-A0BE-D221DED8DE27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03E7BD74-A574-4130-A0BE-D221DED8DE27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03E7BD74-A574-4130-A0BE-D221DED8DE27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03E7BD74-A574-4130-A0BE-D221DED8DE27}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F4FE5006-F5BB-40F9-A02E-8FD94F283F44} = {1CE6E103-6AEE-4494-9C3E-40A01911E559}
+		{0FF456C4-8167-4BCF-90A6-127955099AD2} = {1CE6E103-6AEE-4494-9C3E-40A01911E559}
+		{4B7CC131-9397-4C1D-BFCD-4E7FC9A96E2A} = {1CE6E103-6AEE-4494-9C3E-40A01911E559}
+		{6659547B-452F-4E65-B356-1EDF765E28F9} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{0DB3AFE8-825A-47B2-BD97-23CDCAC5A932} = {F4FE5006-F5BB-40F9-A02E-8FD94F283F44}
+		{B7BB8753-0652-46AD-B00B-D9BA22B71899} = {F4FE5006-F5BB-40F9-A02E-8FD94F283F44}
+		{62463DE2-5C5F-4EFE-8E4F-F4AAC46311AA} = {0DB3AFE8-825A-47B2-BD97-23CDCAC5A932}
+		{5071CA3B-5FE2-46CE-9A01-4D472A8C63C5} = {F4FE5006-F5BB-40F9-A02E-8FD94F283F44}
+		{E2338A77-76A0-4731-9055-549240C6D812} = {5071CA3B-5FE2-46CE-9A01-4D472A8C63C5}
+		{4C464D38-5581-4D6C-86D2-ADF86E8CEE65} = {B7BB8753-0652-46AD-B00B-D9BA22B71899}
+		{790A09AC-1FDB-4218-9300-3994923B1CEA} = {0FF456C4-8167-4BCF-90A6-127955099AD2}
+		{B3AA7689-33B2-4760-A629-C11AC69461DE} = {0FF456C4-8167-4BCF-90A6-127955099AD2}
+		{1292B617-7F98-4951-AC4B-09BF87E9B0A2} = {0FF456C4-8167-4BCF-90A6-127955099AD2}
+		{7A01E2D1-7700-4E10-9EB2-DCD76516F096} = {790A09AC-1FDB-4218-9300-3994923B1CEA}
+		{5E30379E-ED67-4670-A0B6-DCC08703011D} = {1292B617-7F98-4951-AC4B-09BF87E9B0A2}
+		{21AAD338-9922-4F39-9401-ABD1D78A097B} = {B3AA7689-33B2-4760-A629-C11AC69461DE}
+		{03E7BD74-A574-4130-A0BE-D221DED8DE27} = {4B7CC131-9397-4C1D-BFCD-4E7FC9A96E2A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {61F3DEF1-4863-48AC-86B8-16F275DE119A}
+	EndGlobalSection
+EndGlobal
